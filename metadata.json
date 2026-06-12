@@ -1,0 +1,6 @@
+{
+  "name": "BK SMKN 2 Gerung",
+  "description": "Sistem Informasi & Monitoring Bimbingan Konseling (Guru BK) Profesional untuk SMKN 2 Gerung",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
